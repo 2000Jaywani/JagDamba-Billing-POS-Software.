@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+/* =======================
+   BACKGROUND
+======================= */
+.login-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff7ed, #ffe4c7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* =======================
+   CARD
+======================= */
+.login-card {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 35px 30px;
+  box-shadow: 0 18px 45px rgba(255, 150, 80, 0.25);
+  text-align: center;
+  animation: slideUp 0.9s ease;
+}
+
+/* =======================
+   BRANDING
+======================= */
+.hotel-name {
+  font-size: 28px;
+  font-weight: 700;
+  color: #e65100;
+}
+
+.hotel-location {
+  font-size: 14px;
+  color: #777;
+  margin-top: -4px;
+}
+
+.hotel-tagline {
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 22px;
+}
+
+/* =======================
+   ROLE BUTTONS
+======================= */
+.role-box {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.role-btn {
+  padding: 8px 18px;
+  border-radius: 25px;
+  border: 1.5px solid #ffb26b;
+  background: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #e65100;
+  transition: all 0.3s ease;
+}
+
+.role-btn:hover {
+  background: #fff1e0;
+}
+
+.role-btn.active {
+  background: linear-gradient(135deg, #ff9800, #ff6f00);
+  color: #fff;
+  border: none;
+  box-shadow: 0 6px 15px rgba(255, 152, 0, 0.4);
+}
+
+/* =======================
+   INPUT
+======================= */
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #ffd3a3;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #fff;
+  transition: all 0.25s ease;
+}
+
+.input-group:focus-within {
+  border-color: #ff9800;
+  box-shadow: 0 0 0 3px rgba(255, 152, 0, 0.15);
+}
+
+.input-group i {
+  margin-right: 10px;
+  color: #ff9800;
+  font-size: 16px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+  background: transparent;
+}
+
+/* =======================
+   BUTTON
+======================= */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #ff9800, #ff6f00);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(255, 152, 0, 0.5);
+}
+
+/* =======================
+   REGISTER
+======================= */
+.register-text {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #666;
+}
+
+.register-text span {
+  color: #ff6f00;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* =======================
+   ANIMATIONS
+======================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

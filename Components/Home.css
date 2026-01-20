@@ -1,0 +1,128 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.home-wrapper {
+  background: linear-gradient(135deg, #fff7ed, #ffe4c7);
+  min-height: 100vh;
+  color: #333;
+}
+
+.navbar {
+  width: 100%;
+  background-color: #ff7f50;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar-links a:hover {
+  color: #ffe4c7;
+}
+
+.home-container {
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.home-container > div {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.home-container > div:hover {
+  transform: translateY(-5px);
+}
+
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #ff7f50;
+}
+
+.product-card {
+  background: #fff8f2;
+  border: 1px solid #ffd4b8;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.pos-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.reports-table th,
+.reports-table td {
+  padding: 12px 15px;
+  border: 1px solid #ffe4c7;
+  text-align: left;
+}
+
+.reports-table th {
+  background-color: #ff7f50;
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .navbar-links {
+    gap: 15px;
+  }
+  .home-container {
+    padding: 15px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pos-container {
+    flex-direction: column;
+  }
+} 
